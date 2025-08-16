@@ -1,0 +1,23 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+huggingface-hub = "*"
+streamlit = "*"
+langchain = "*"
+langchain-core = "*"
+langchain-community = "*"
+langchain-huggingface = "*"
+sentence-transformers = "*"
+faiss-cpu = "*"
+pypdf = "*"
+fastapi = "*"
+uvicorn = "*"
+twilio = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
